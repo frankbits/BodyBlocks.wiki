@@ -22,3 +22,11 @@ Welcome to the BodyBlocks wiki!
 - User Study Results: https://docs.google.com/spreadsheets/d/1kSNhxYcQuA2FeD0A6Dr0CSWzBxfklHLACQjc3dIXSqg/edit?usp=sharing
 - Presentation: https://docs.google.com/presentation/d/1JEn9AH34F5G7uSSBNv6FMB87FvhjR0T1enxvAiOGus0/edit?usp=sharing
 - Report: https://docs.google.com/document/d/1QvcZ2_NR8qWjEmkOe7A0oznGK8qxdg-REskF8VhcqX0/edit?usp=drivesdk
+
+## Colors:
+* Website Accent: `#48d6ff`
+* Logo Blau: `#6BE5F2`
+* Logo Grün: `#80bf40`
+* Logo Orange: `#f29b31`
+
+https://www.realtimecolors.com/?colors=ffffff-242424-69e4f2-80bf40-f29b31&fonts=Inter-Inter
