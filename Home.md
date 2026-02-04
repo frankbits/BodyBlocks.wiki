@@ -26,7 +26,7 @@ Welcome to the BodyBlocks wiki!
 - Presentation:  
   https://docs.google.com/presentation/d/1JEn9AH34F5G7uSSBNv6FMB87FvhjR0T1enxvAiOGus0/edit?usp=sharing
 - Report:  
-  https://docs.google.com/document/d/1QvcZ2_NR8qWjEmkOe7A0oznGK8qxdg-REskF8VhcqX0/edit?usp=drivesdk
+  https://docs.google.com/document/d/1QvcZ2_NR8qWjEmkOe7A0oznGK8qxdg-REskF8VhcqX0/edit?usp=sharing
 
 ## Colors:
 * Website Accent: `#48d6ff`
